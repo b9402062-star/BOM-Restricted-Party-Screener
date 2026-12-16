@@ -1,13 +1,13 @@
 {
-  "run_started": "2026-12-16T01:48:55Z",
+  "run_started": "2026-12-16T16:36:02Z",
   "info": [
     "UFLPA Entity List: OK (210 rows)",
     "FCC Covered List: OK (11 rows)",
     "EU Sanctioned Entities: OK (1850 rows)",
-    "OFAC (Consolidated Screening List): OK (10512 rows)"
+    "OFAC (Consolidated Screening List): OK (10476 rows)"
   ],
   "warnings": [],
   "errors": [],
-  "run_finished": "2026-12-16T01:49:22Z",
-  "total_rows": 12583
+  "run_finished": "2026-12-16T16:36:38Z",
+  "total_rows": 12547
 }
