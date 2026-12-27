@@ -1,5 +1,5 @@
 {
-  "run_started": "2026-12-26T12:15:38Z",
+  "run_started": "2026-12-27T12:30:22Z",
   "info": [
     "UFLPA Entity List: OK (210 rows)",
     "FCC Covered List: OK (11 rows)",
@@ -8,6 +8,6 @@
   ],
   "warnings": [],
   "errors": [],
-  "run_finished": "2026-12-26T12:16:20Z",
+  "run_finished": "2026-12-27T12:31:05Z",
   "total_rows": 13387
 }
